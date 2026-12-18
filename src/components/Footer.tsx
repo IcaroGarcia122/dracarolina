@@ -1,7 +1,7 @@
 import React from 'react';
 import { BookingConfig } from '../types';
 import { BrandLogo } from './BrandLogo';
-import { Instagram, MessageCircle, Globe, Languages } from 'lucide-react';
+import { Instagram, MessageCircle } from 'lucide-react';
 
 interface FooterProps {
   config: BookingConfig;
@@ -72,11 +72,8 @@ export const Footer: React.FC<FooterProps> = ({ config }) => {
           {/* Right Signature Quote with fine vertical divider */}
           <div className="hidden md:flex flex-col items-start gap-1 border-l border-[#DFC8C2] pl-6 text-left">
             <p className="font-sans text-xs text-[#7D6B70] leading-relaxed max-w-[240px]">
-              Cuidado médico em saúde mental para adultos no Brasil e exterior.
+              Cuidado médico em saúde mental para adultos em todo o Brasil.
             </p>
-            <span className="text-[11px] text-[#8C4E5B] font-medium">
-              Consultas em Português e Inglês
-            </span>
           </div>
         </div>
 
@@ -95,7 +92,7 @@ export const Footer: React.FC<FooterProps> = ({ config }) => {
               Atendimento online exclusivamente particular (para adultos)
             </p>
             <p className="text-[11px] text-[#7D6B70]">
-              Telemedicina para todo o Brasil e pacientes no exterior • Não atende convênios
+              Telemedicina para todo o Brasil • Não atende convênios
             </p>
           </div>
         </div>

@@ -117,7 +117,7 @@ export const MentalHealthSection: React.FC<MentalHealthSectionProps> = ({ onOpen
           </h2>
 
           <p className="font-sans text-base sm:text-lg text-[#524146] font-normal leading-relaxed text-balance">
-            Mudanças no humor, no sono, na energia ou na forma de lidar com o dia a dia merecem atenção. Ofereço acompanhamento médico em saúde mental para <strong>adultos</strong> em todo o Brasil e para pacientes no exterior, com consultas em português e inglês.
+            Mudanças no humor, no sono, na energia ou na forma de lidar com o dia a dia merecem atenção. Ofereço acompanhamento médico em saúde mental para <strong>adultos</strong> em todo o Brasil.
           </p>
         </div>
 

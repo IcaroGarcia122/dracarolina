@@ -20,7 +20,7 @@ export const FaqSection: React.FC = () => {
     {
       question: 'Quem pode ser atendido e onde?',
       answer:
-        'O atendimento é voltado para adultos (a partir de 18 anos), realizado por telemedicina para pacientes em todo o Brasil e para brasileiros residentes no exterior. Consultas também estão disponíveis em inglês para pacientes estrangeiros (consultations in English available).',
+        'O atendimento é voltado para adultos (a partir de 18 anos), realizado por telemedicina para pacientes em todo o Brasil.',
     },
     {
       question: 'Quais transtornos e condições a Dra. atende?',
@@ -36,17 +36,12 @@ export const FaqSection: React.FC = () => {
     {
       question: 'O atendimento é online ou presencial?',
       answer:
-        'O atendimento é realizado exclusivamente online, por telemedicina, com segurança e sigilo, para pacientes no Brasil e exterior.',
+        'O atendimento é realizado exclusivamente online, por telemedicina, com segurança e sigilo, para pacientes em todo o Brasil.',
     },
     {
       question: 'O atendimento é particular?',
       answer:
         'Sim. O atendimento é exclusivamente particular. Não realizo atendimento por convênios ou planos de saúde.',
-    },
-    {
-      question: 'As consultas podem ser realizadas em outros idiomas?',
-      answer:
-        'Sim! As consultas estão disponíveis em português e em inglês, permitindo o atendimento de brasileiros no exterior bem como de pacientes estrangeiros que se comuniquem em inglês.',
     },
     {
       question: 'Todo tratamento precisa de medicação?',
@@ -111,7 +106,7 @@ export const FaqSection: React.FC = () => {
 
             {/* Intro text justified */}
             <p className="font-sans text-sm sm:text-base text-[#524146] mt-6 leading-relaxed max-w-sm text-justify hyphens-auto">
-              Tire suas principais dúvidas sobre o formato das consultas online para adultos, atendimento no Brasil e no exterior, consultas em inglês e acompanhamento médico.
+              Tire suas principais dúvidas sobre o formato das consultas online para adultos, atendimento em todo o Brasil e acompanhamento médico.
             </p>
           </div>
 

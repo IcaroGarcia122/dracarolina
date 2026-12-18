@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, ArrowRight, Video, Globe, Languages } from 'lucide-react';
+import { Calendar, ArrowRight, Video, MapPin } from 'lucide-react';
 
 interface FinalCtaProps {
   onOpenBooking: () => void;
@@ -46,8 +46,8 @@ export const FinalCta: React.FC<FinalCtaProps> = ({ onOpenBooking }) => {
                     <span>Consulta online para adultos • Atendimento particular</span>
                   </div>
                   <div className="flex items-center gap-1.5 text-[11px]">
-                    <Globe className="w-3.5 h-3.5 text-[#B87986]" />
-                    <span>Brasil e exterior • Consultas em Português e Inglês</span>
+                    <MapPin className="w-3.5 h-3.5 text-[#B87986]" />
+                    <span>Telemedicina para todo o Brasil</span>
                   </div>
                 </div>
               </div>

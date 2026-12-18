@@ -1,5 +1,5 @@
 import React from 'react';
-import { Video, ShieldCheck, Globe, Languages } from 'lucide-react';
+import { Video, MapPin } from 'lucide-react';
 
 export const HowItWorks: React.FC = () => {
   const steps = [
@@ -7,7 +7,7 @@ export const HowItWorks: React.FC = () => {
       num: '01',
       title: 'Primeiro contato',
       description:
-        'Você solicita o agendamento da sua consulta médica online pelo WhatsApp (+55 61 99953-3860), informando o período preferido e o idioma desejado (português ou inglês).',
+        'Você solicita o agendamento da sua consulta médica online pelo WhatsApp (+55 61 99953-3860), informando o período preferido.',
       tag: 'ETAPA 01',
     },
     {
@@ -56,12 +56,8 @@ export const HowItWorks: React.FC = () => {
               Online para adultos • Particular
             </span>
             <span className="inline-flex items-center gap-1.5 bg-white/95 border border-[#DFC8C2] px-3.5 py-1.5 rounded-full font-medium shadow-2xs">
-              <Globe className="w-3.5 h-3.5 text-[#B87986]" />
-              Brasil e exterior
-            </span>
-            <span className="inline-flex items-center gap-1.5 bg-white/95 border border-[#DFC8C2] px-3.5 py-1.5 rounded-full font-medium shadow-2xs">
-              <Languages className="w-3.5 h-3.5 text-[#B87986]" />
-              Português & English
+              <MapPin className="w-3.5 h-3.5 text-[#B87986]" />
+              Todo o Brasil
             </span>
           </div>
         </div>

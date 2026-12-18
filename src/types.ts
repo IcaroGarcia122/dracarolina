@@ -13,7 +13,6 @@ export interface BookingConfig {
   postGradInfo: string;
   careModality: string;
   audience: string;
-  languages: string;
 }
 
 export const DEFAULT_BOOKING_CONFIG: BookingConfig = {
@@ -31,5 +30,4 @@ export const DEFAULT_BOOKING_CONFIG: BookingConfig = {
   postGradInfo: "Pós-graduada em Psiquiatria e Psicofarmacologia — NÃO ESPECIALISTA",
   careModality: "Atendimento online particular por telemedicina",
   audience: "Atendimento online para adultos",
-  languages: "Consultas disponíveis em português e inglês",
 };

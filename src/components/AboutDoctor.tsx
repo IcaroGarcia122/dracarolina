@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Globe, Languages, Instagram, MessageCircle } from 'lucide-react';
+import { ArrowRight, MapPin, Instagram, MessageCircle } from 'lucide-react';
 import aboutBgWebp from '../assets/images/about-bg.webp';
 import aboutBgPng from '../assets/images/about-bg.png';
 
@@ -114,15 +114,11 @@ export const AboutDoctor: React.FC<AboutDoctorProps> = ({ onOpenAboutModal }) =>
                 </p>
               </div>
 
-              {/* Geographic and Language scope */}
+              {/* Geographic scope */}
               <div className="pt-2.5 border-t border-[#DFC8C2]/50 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs sm:text-[13px] text-[#524146]">
                 <span className="flex items-center gap-1.5">
-                  <Globe className="w-3.5 h-3.5 text-[#B87986]" />
-                  Telemedicina para o Brasil e exterior
-                </span>
-                <span className="flex items-center gap-1.5">
-                  <Languages className="w-3.5 h-3.5 text-[#B87986]" />
-                  Consultas em português e inglês
+                  <MapPin className="w-3.5 h-3.5 text-[#B87986]" />
+                  Telemedicina para todo o Brasil
                 </span>
                 <span className="text-[#8C4E5B] font-semibold">
                   Atendimento para adultos • Particular

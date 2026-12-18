@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calendar, ArrowRight, Video, Globe, Languages, ShieldCheck } from 'lucide-react';
+import { Calendar, ArrowRight, Video, MapPin } from 'lucide-react';
 import heroBgWebp from '../assets/images/hero-bg.webp';
 import heroBgPng from '../assets/images/hero-bg.png';
 
@@ -38,16 +38,30 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onExploreCare }) => {
 
       <div className="max-w-6xl mx-auto px-6 sm:px-10 w-full relative z-10">
         <div className="max-w-2xl text-left">
-          {/* Eye-catching Kicker Badge */}
-          <div className="inline-flex flex-wrap items-center gap-2 sm:gap-2.5 px-3.5 sm:px-4 py-1.5 rounded-full bg-white/95 border border-[#B87986]/40 shadow-xs mb-6 backdrop-blur-md">
-            <span className="w-2 h-2 rounded-full bg-[#B87986] animate-pulse" />
-            <span className="font-sans text-[11px] sm:text-xs font-semibold tracking-[0.25em] uppercase text-[#67434B]">
-              CUIDADO EM SAÚDE MENTAL
-            </span>
-            <span className="w-3.5 h-px bg-[#B87986]/40 hidden sm:inline-block" />
-            <span className="text-[11px] text-[#8C4E5B] font-medium hidden sm:inline-block">
-              Dra. Carolina Zampronha • Médica
-            </span>
+          {/* Top Kicker & Doctor Identification */}
+          <div className="mb-5 sm:mb-6 max-w-xl">
+            <div className="inline-flex items-center gap-2.5 mb-3">
+              <span className="w-2 h-2 rounded-full bg-[#B87986] animate-pulse" />
+              <span className="font-sans text-[11px] sm:text-xs font-semibold tracking-[0.25em] uppercase text-[#67434B]">
+                CUIDADO EM SAÚDE MENTAL
+              </span>
+              <span className="w-8 sm:w-12 h-px bg-[#B87986]/40" />
+            </div>
+
+            <div className="border-l-2 border-[#B87986]/50 pl-3.5 sm:pl-4 space-y-0.5">
+              <p className="font-serif text-xl sm:text-2xl font-medium tracking-tight text-[#2E2225] leading-snug">
+                Dra. Carolina Zampronha
+              </p>
+              <p className="font-sans text-[11.5px] sm:text-[13px] text-[#524146] font-medium tracking-wide leading-relaxed">
+                Médica de Família <span className="text-[#B87986] mx-1">|</span> RQE 25334 <span className="text-[#B87986] mx-1">|</span> CRM-DF 29767
+              </p>
+              <p className="font-sans text-[11.5px] sm:text-[12.5px] text-[#67434B] font-normal leading-snug">
+                Pós-graduada em Psiquiatria{' '}
+                <span className="text-[9.5px] sm:text-[10px] font-medium tracking-[0.1em] uppercase text-[#7D6B70]/85 whitespace-nowrap">
+                  (NÃO ESPECIALISTA)
+                </span>
+              </p>
+            </div>
           </div>
 
           {/* Slogan Container */}
@@ -93,23 +107,16 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onExploreCare }) => {
               Cuidado em saúde mental com atenção à sua história e às suas necessidades.
             </p>
 
-            {/* Comprehensive Scope & Modality Tags */}
-            <div className="space-y-2 mb-8 max-w-xl">
-              <div className="flex flex-wrap items-center gap-2 text-xs sm:text-[13px] text-[#423337]">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 border border-[#DFC8C2] font-medium shadow-2xs">
-                  <Video className="w-3.5 h-3.5 text-[#B87986]" />
-                  Atendimento online para adultos • Particular
-                </span>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 border border-[#DFC8C2] font-medium shadow-2xs">
-                  <Globe className="w-3.5 h-3.5 text-[#B87986]" />
-                  Todo o Brasil & brasileiros no exterior
-                </span>
-              </div>
-
-              <div className="inline-flex items-center gap-2 text-xs text-[#67434B] bg-[#DFC8C2]/20 border border-[#DFC8C2]/60 px-3 py-1 rounded-xl">
-                <Languages className="w-3.5 h-3.5 text-[#B87986] shrink-0" />
-                <span>Consultas em <strong>português e inglês</strong> (including foreign patients)</span>
-              </div>
+            {/* Scope & Modality Tags */}
+            <div className="flex flex-wrap items-center gap-2 text-xs sm:text-[13px] text-[#423337] mb-8 max-w-xl">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 border border-[#DFC8C2] font-medium shadow-2xs">
+                <Video className="w-3.5 h-3.5 text-[#B87986]" />
+                Atendimento online para adultos • Particular
+              </span>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 border border-[#DFC8C2] font-medium shadow-2xs">
+                <MapPin className="w-3.5 h-3.5 text-[#B87986]" />
+                Todo o Brasil
+              </span>
             </div>
           </div>
 

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, MessageCircle, Video, ArrowRight, ShieldCheck, Clock, CheckCircle2, Globe, Languages } from 'lucide-react';
+import { X, MessageCircle, Video, ArrowRight, ShieldCheck, Clock, MapPin } from 'lucide-react';
 import { BookingConfig } from '../types';
 import { BrandLogo } from './BrandLogo';
 
@@ -17,7 +17,6 @@ export const BookingModal: React.FC<BookingModalProps> = ({
   const [patientName, setPatientName] = useState('');
   const [patientPhone, setPatientPhone] = useState('');
   const [patientPeriod, setPatientPeriod] = useState('Indiferente');
-  const [patientLanguage, setPatientLanguage] = useState<'pt' | 'en'>('pt');
 
   if (!isOpen) return null;
 
@@ -25,18 +24,17 @@ export const BookingModal: React.FC<BookingModalProps> = ({
     e.preventDefault();
 
     let message = '';
-    const langNote = patientLanguage === 'en' ? ' [Consulta em inglês / English consultation]' : '';
 
     if (patientName.trim()) {
       message = `Olá, Dra. Carolina e equipe! Me chamo ${patientName.trim()}${
         patientPhone.trim() ? ` (${patientPhone.trim()})` : ''
       }. Gostaria de solicitar agendamento para consulta médica online em saúde mental (particular, para adulto)${
         patientPeriod !== 'Indiferente' ? ` no período da ${patientPeriod.toLowerCase()}` : ''
-      }${langNote}.`;
+      }.`;
     } else {
       message = `Olá, Dra. Carolina! Gostaria de informações sobre agendamento de consulta médica online em saúde mental (particular, para adulto)${
         patientPeriod !== 'Indiferente' ? ` no período da ${patientPeriod.toLowerCase()}` : ''
-      }${langNote}.`;
+      }.`;
     }
 
     const whatsappUrl = `https://wa.me/${config.whatsappRaw}?text=${encodeURIComponent(message)}`;
@@ -84,12 +82,8 @@ export const BookingModal: React.FC<BookingModalProps> = ({
           </div>
           <div className="space-y-1 text-xs text-[#524146] pl-6">
             <p className="flex items-center gap-1.5">
-              <Globe className="w-3.5 h-3.5 text-[#B87986]" />
-              <span>Para pacientes em todo o Brasil e brasileiros no exterior</span>
-            </p>
-            <p className="flex items-center gap-1.5">
-              <Languages className="w-3.5 h-3.5 text-[#B87986]" />
-              <span>Consultas em português ou inglês (including foreign patients)</span>
+              <MapPin className="w-3.5 h-3.5 text-[#B87986]" />
+              <span>Para pacientes em todo o Brasil</span>
             </p>
             <p className="flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-[#B87986]" />
@@ -116,33 +110,17 @@ export const BookingModal: React.FC<BookingModalProps> = ({
             />
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <div>
-              <label className="block font-sans text-xs font-medium text-[#423337] mb-1.5">
-                WhatsApp de contato
-              </label>
-              <input
-                type="tel"
-                value={patientPhone}
-                onChange={(e) => setPatientPhone(e.target.value)}
-                placeholder="+55 (61) 99999-9999"
-                className="w-full px-4 py-2.5 rounded-xl border border-[#E8DFD9] bg-white text-sm text-[#2E2225] placeholder:text-[#7D6B70]/60 focus:outline-none focus:border-[#B87986] focus:ring-1 focus:ring-[#B87986]"
-              />
-            </div>
-
-            <div>
-              <label className="block font-sans text-xs font-medium text-[#423337] mb-1.5">
-                Idioma da consulta
-              </label>
-              <select
-                value={patientLanguage}
-                onChange={(e) => setPatientLanguage(e.target.value as 'pt' | 'en')}
-                className="w-full px-4 py-2.5 rounded-xl border border-[#E8DFD9] bg-white text-sm text-[#2E2225] focus:outline-none focus:border-[#B87986] focus:ring-1 focus:ring-[#B87986]"
-              >
-                <option value="pt">Português</option>
-                <option value="en">English (Inglês)</option>
-              </select>
-            </div>
+          <div>
+            <label className="block font-sans text-xs font-medium text-[#423337] mb-1.5">
+              WhatsApp de contato
+            </label>
+            <input
+              type="tel"
+              value={patientPhone}
+              onChange={(e) => setPatientPhone(e.target.value)}
+              placeholder="+55 (61) 99999-9999"
+              className="w-full px-4 py-2.5 rounded-xl border border-[#E8DFD9] bg-white text-sm text-[#2E2225] placeholder:text-[#7D6B70]/60 focus:outline-none focus:border-[#B87986] focus:ring-1 focus:ring-[#B87986]"
+            />
           </div>
 
           <div>

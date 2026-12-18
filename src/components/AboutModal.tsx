@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, Heart, Shield, Sparkles, ArrowRight, Video, Globe, Languages, Instagram, MessageCircle } from 'lucide-react';
+import { X, Heart, Shield, Sparkles, ArrowRight, Video, MapPin, Instagram } from 'lucide-react';
 import insetImg from '../assets/images/493cfc2f-aaff-4dd0-87a0-d8cba751f397.png';
 import { BrandLogo } from './BrandLogo';
 
@@ -142,12 +142,8 @@ export const AboutModal: React.FC<AboutModalProps> = ({
                 <span>Atendimento online exclusivamente particular (para adultos)</span>
               </p>
               <p className="flex items-center gap-1.5 text-xs text-[#524146]">
-                <Globe className="w-3.5 h-3.5 text-[#B87986]" />
-                <span>Telemedicina para todo o Brasil e brasileiros no exterior</span>
-              </p>
-              <p className="flex items-center gap-1.5 text-xs text-[#524146]">
-                <Languages className="w-3.5 h-3.5 text-[#B87986]" />
-                <span>Consultas em português e inglês (including foreign patients)</span>
+                <MapPin className="w-3.5 h-3.5 text-[#B87986]" />
+                <span>Telemedicina para todo o Brasil</span>
               </p>
             </div>
           </div>
